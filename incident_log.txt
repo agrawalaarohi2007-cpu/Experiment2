@@ -1,0 +1,114 @@
+
+--- 2026-04-19 16:15:48 ---
+Role: Hotel Staff
+Description: Smoke and possible fire detected in the hotel area.
+
+
+--- 2026-04-19 16:16:05 ---
+Role: Hotel Staff
+Description: Water is flooding the ground floor of the hotel.
+
+
+--- 2026-04-19 16:18:13 ---
+Role: Hotel Staff
+Description: Smoke and possible fire detected in the hotel area.
+
+
+--- 2026-04-19 16:18:26 ---
+Role: Guest
+Description: Smoke and possible fire detected in the hotel area.
+
+
+--- 2026-04-19 16:20:17 ---
+Role: Guest
+Description: Smoke and possible fire detected in the hotel area.
+
+
+--- 2026-04-19 16:20:21 ---
+Role: Guest
+Description: Suspicious person acting strangely near guest rooms.
+
+
+--- 2026-04-19 16:20:28 ---
+Role: Manager
+Description: Water is flooding the ground floor of the hotel.
+
+
+--- 2026-04-19 16:20:33 ---
+Role: Manager
+Description: Suspicious person acting strangely near guest rooms.
+
+
+--- 2026-04-19 16:26:54 ---
+Role: Hotel Staff
+Description: Smoke and possible fire detected in the hotel area.
+
+
+--- 2026-04-19 16:28:57 ---
+Role: Guest
+Description: Smoke and possible fire detected in the hotel area.
+
+
+--- 2026-04-19 16:29:10 ---
+Role: Manager
+Description: A guest is unconscious and having difficulty breathing.
+
+
+--- 2026-04-19 16:29:20 ---
+Role: Manager
+Description: Water is flooding the ground floor of the hotel.
+
+
+--- 2026-04-19 16:39:10 ---
+Role: Hotel Staff
+Description: Smoke and possible fire detected in the hotel area.
+
+
+--- 2026-04-19 16:41:18 ---
+Role: Hotel Staff
+Description: Suspicious person acting strangely near guest rooms.
+
+
+--- 2026-04-19 17:28:46 ---
+Role: Hotel Staff
+Description: Smoke and possible fire detected in the hotel area.
+
+2026-04-19 18:02:45 | Hotel Staff | Smoke and fire visible near room 305.
+2026-04-19 18:12:48 | Hotel Staff | A guest has collapsed and is not breathing normally.
+2026-04-19 18:32 | Role: Guest | Smoke and fire visible in the area.
+2026-04-19 18:35 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 19:39 | Location: bangalore | Role: Hotel Staff | Emergency: Smoke and fire visible in the area.
+2026-04-19 19:40 | Location: lobby | Role: Hotel Staff | Emergency: Smoke and fire visible in the area.
+2026-04-19 19:42 | Location: lobby | Role: Hotel Staff | Emergency: Smoke and fire visible in the area.
+2026-04-19 20:53 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 20:53 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 20:53 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 20:53 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 20:53 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 20:54 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 20:54 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 20:54 | Pincode: 711202 | Role: Hotel Staff | Guest is unconscious and not breathing normally.
+2026-04-19 20:56 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 20:56 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 20:56 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 20:56 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 20:56 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 20:56 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 20:56 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 20:56 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 20:56 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 20:58 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 21:03 | Pincode: 517001 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 21:08 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 21:25 | Pincode: 123456 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 21:43 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 21:47 | Pincode: 711202 | Role: Hotel Staff | Guest is unconscious and not breathing normally.
+2026-04-19 21:53 | Pincode: 827001 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 21:54 | Pincode: 492014 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 21:58 | Pincode: 492014 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 22:07 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 22:08 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 22:33 | Pincode: 480202 | Role: Hotel Staff | Guest is unconscious and not breathing normally.
+2026-04-19 22:34 | Pincode: 482002 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-19 22:49 | Pincode: 532001 | Role: Guest | Smoke and fire visible in the area.
+2026-04-21 17:56 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
